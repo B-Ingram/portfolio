@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html>
+
+<!-- code comments in HTML look like this :) -->
+
+<head>
+  <!-- meta info -->
+  <title>Portfolio Home - B Ingram</title><!-- "<title>" refers to tab text -->
+  <link rel="stylesheet" type="text/css" href="../styles/portfolio-css.css"><!-- from "BLANK" to 'portfolio-css' for testing -->
+
+  <meta charset="UTF-8"><!-- tells the document to use UTF-8 character encoding -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"><!-- checks whether the size of the screen displaying the page -->
+  <!-- Remember to optimize for mobile eventually! Wanna be inclusive! -->
+</head>
+
+
+<!-- visible page elements/ end of meta -->
+
+<body class="homepage"> <!-- links to background images in css -->
+
+<header>
+  <h1 class="topheader">
+  Who I Am</h1>
+</header>
+
+<!-- profile picture -->
+
+<div class="imagebox">
+  <img src="../images/profilepic.jpg" alt="A professional photo of Bianca.">
+<div class="imagetext"> 
+  <h2>Hello!</h2>
+  <br>
+  <p style="font-size: clamp(12px, 2.5vw, 35px); margin-top: 0.1em; margin-right: -13%; text-align: left">
+    I'm <b>Bianca</b>, a digital artist and animator soon to graduate from the University of Central Florida.
+  </p>
+  <p style="font-size: clamp(10px, 2vw, 25px);">
+    I like to experiment with many different creative mediums, expanding my skillset by taking on new challenges. I made this portfolio to display that variety in my work, from fully digital art to real-world photographs.
+  </p>
+</div> <!-- end of text -->
+</div>
+
+<main class="aboutme"> <!-- main text portion -->
+
+  <p>
+    I grew up in Rutherford, New Jersey, where I lived for 16 years before moving to Florida. I first learned animation on the Nintendo 3DS's Flipnote Studio, and continued to practice in childhood using notebook-paper flipbooks, developing my unique style and my fundamentals. In my early practice, I gained an appreciation for high saturation, colorful lighting, close-up photography, and children's fiction writing that carried into adulthood.
+  </p>
+  <p>
+    When I drew or wrote, I found myself frustrated that my characters couldn't "move" on a simple piece of paper. A drawing could capture a dramatic pose, and writing could describe an action, but it was only through real animation that a character could truly come alive. A cartoon or movie seemed to me like the culmination of the creative process, where art and storytelling came together to breathe life into a character and their world. 
+  </p>
+  <p>
+    I set my sights on a career in animation, where I hoped to make children's cartoons for others to grow up on, as I had.
+  </p>
+  <p>
+    My family moved to Florida in 2020, where I completed my last years of high school in Boca Raton. Boca's community high school was particularily influential for me and my work because of their photography elective class. The teacher was a strong supporter of dramatic, colorful lighting in his work, often lecturing about how color can change the entire meaning of a composition. He encouraged us to bump up the contrast and saturation of an image to bring out the vibrancy of the colors, a technique I still use on some of my personal photos. 
+  </p>
+  <p>
+    I moved into my college dorm at the University of Central Florida in 2023, and am still working towards my expected graduation in 2027. Wish me luck :)
+  </p>
+
+</main>
+<header>
+  <h1>
+  What I Do</h1>
+</header>
+<main>
+
+<div class="imagebox2">
+  <img src="../images/Inktober2025_12_shredded.jpg" alt="A drawing of a sleeping rat.">
+  <p>
+    I am proud to announce that I am working on my first major hand-animated project, to be posted on my YouTube channel upon completion. It is a fan project dedicated to my sister Camilla, about a game she is obsessed with. I started this project on February 22, 2026, and as of November 19 I am currently over 110 hours into its production. Admittedly, the project has taken much longer than anticipated, though throughout the process I’ve picked up some time saving tips that I'm excited to carry into future projects. My hope is that this video will be the first step in my YouTube channel's relaunch!
+  </p>
+  <p>
+    Apart from that, I have mainly been focused on my studies in college, where I am being professionally trained for a career in the arts. I have practiced observational drawing of real-world subjects, human figure drawings, storyboards and film projects, and mixed media work including sculptures and paintings. Most of my classes have a focus on industry standard technologies, especially Adobe products like Photoshop and Illustrator.
+  </p>
+  <p>
+    When I have free time, I enjoy writing about fantasy or sci-fi settings, creating elaborate worldbuilding projects to occupy myself with. I also enjoy sketching the ideas and characters from my worlds to better visualize them, sometimes posting my drawings on my personal art accounts. I also draw characters from franchises I enjoy. And, of course, I have my longstanding animation projects to return to.
+</div>
+
+</main>
+<header>
+  <h1>
+  Portfolios</h1>
+</header>
+<main>
+
+  <p>
+    In the navigation bar at the top of the page, you can find examples of some of the work I've done. Based on what you're looking for, I've separated my work into three categories: Artwork, Film & Photo, and Writing & Code. You'll also find a Contact Me tab with my information.
+  </p>
+  <p>
+    I am primarily an artist, but I also wanted to showcase some of the other work I am proud of that may not have fit into the Artwork category. I appreciate your interest in my work!
+  </p>
+
+  <br><br><br>
+  <footer>
+    <p>&copy; <span id="year"></span> Bianca Ingram. All rights reserved.</p>
+  </footer>
+<!-- This will automatically update the copyright year in the footer -->
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+
+</main>
+
+</body>
+
+<nav>
+
+<p></p>
+
+  <p>
+    <a href="index.html" class="navbutton">
+    About Me
+    <span class="navdesc">My background and the type of work I do.</span>
+    </a>
+  </p>
+  <p>
+    <a href="portfolio-artwork.html" class="navbutton">
+    Artwork
+    <span class="navdesc">2D and 3D pieces using traditional or digital media.</span>    
+    </a>
+  </p>
+  <p>
+    <a href="portfolio-error.html" class="navbutton">
+    Film & Photo
+    <span class="navdesc">Artistic pieces shot on camera.</span> 
+    </a>
+  </p>
+  <p>
+    <a href="portfolio-error.html" class="navbutton">
+    Writing & Code
+    <span class="navdesc">Creative and academic writing projects.</span> 
+    </a>
+  </p>
+    <p>
+    <a href="portfolio-error.html" class="navbutton">
+    Contact Me
+    <span class="navdesc">Commission details and work inquiries.</span>
+    </a>
+  </p>
+
+<p></p>
+
+</nav>
+
+</html>

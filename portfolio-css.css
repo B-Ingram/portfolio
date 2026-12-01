@@ -1,0 +1,282 @@
+@charset "UTF-8";
+
+/* code comments in CSS look like this :) */
+
+/* YELLOW		EDBE00 */
+/* TAN			EDE5D7 */
+/* DARK TAN 	C7B6A4 */
+/* RICH BROWN	7F542A */
+/* BROWN		423D39 */
+/* BLUE			D3E4EA */
+
+/* NAVY			rgb(0, 11, 98)		000B62 */
+/* GREY			rgb(93, 106, 133)	5D6A85 */
+
+
+/* MAIN TEXT AND HOMEPAGE SECTION */
+
+
+body {
+/* Base styling for entire page unless otherwise specified */
+	font-size: 20px; font-family: Times New Roman;		/* Text size and font */
+	color: #423D39;								/* Text color */
+	line-height: 1.5;							/* Adds space between lines (web default 1.2) */
+	text-align: justify;						/* Justifies text into a box */
+	background-color: #EDE5D7; 					/* Solid background color */
+}
+
+main {
+/* Styling for text portion of document */
+	margin: 50px 20%;							/* Top, Right, Bottom, Left margin */
+	padding: 20px;								/* Space between text and box edge */
+	border-radius: 20px;
+}
+
+.aboutme {
+	background: linear-gradient(180deg, rgba(237, 229, 215, 0.5), rgba(237, 229, 215, 1), rgba(237, 229, 215, 1), rgba(237, 229, 215, 1)); /* Uses rgb for opacity */
+	margin-top: -2vw; 							/* Moves text up slightly */
+	text-shadow: 0px 0px 2px #C7B6A4;			/* Text shadow; horizontal skew, vertical skew, blur, color */
+}
+
+header {
+	display: flex;
+	justify-content: center;
+	margin: 50px 10%;
+}
+
+.topheader {
+/* The first header on the page needs an extra top margin to be read below the nav bar */
+	margin-top: 60px;							/* Top, Right, Bottom, Left margin */
+}
+
+h1 {
+/* Main header text style */
+	font-size: 80px; font-family: Georgia;		/* Text size and font */
+	color: #423D39;								/* Text color */
+	text-shadow: 0px 3px 0.5px #7F542A;			/* Text shadow; horizontal skew, vertical skew, blur, color */
+	width: 150%;								/* Top, Right, Bottom, Left margin */
+	text-wrap: nowrap;
+
+/* Adds a text box behind main header */
+    background: linear-gradient(180deg, #EDBE00, #FFE270);		/* Adds a colored text box */
+	text-align: center;							/* Centers the text in the box */
+	padding: 20px;								/* Gives text room inside the box */
+	border-radius: 60px;						/* Rounded corners */
+}
+
+h2 {
+/* Secondary header style */
+	font-size: 50px; font-family: Georgia;		/* Text size and font */
+	color: #7F542A;								/* Text color */
+}
+
+h3 {
+/* Header inside image popup */
+	font-size: 30px; font-family: Georgia;
+	color: #EDBE00;
+}
+
+.imagebox {
+/* Container for image and text */
+	display: flex;
+	justify-content: center;
+	margin: 50px 10%;
+	height: 40vw; 
+	position: relative;
+	text-shadow: 0px 0px 3px #C7B6A4;			/* Text shadow; horizontal skew, vertical skew, blur, color */
+}
+
+.imagebox img {
+/* Image location */
+	z-index: -1;								/* Puts image behind text (z index is layer) */
+	position: absolute; 						/* Fixes position and makes text ignore it */
+	top: -25vw;									/* Exact location under header bar */
+    width: 120%;								/* Image size */
+    height: auto;
+}
+
+.imagetext {
+/* Text location */
+    position: absolute;
+    left: 0; width: 49%;
+    top: -10%;
+    height: 40vw;
+}
+
+.imagetext h2 {
+/* Header style */
+    text-align: center; 
+    font-size: clamp(10px, 5vw, 50px);			/* Minimum size, multiplication with viewport, maximum size */
+    margin-bottom: 0.3em;
+}
+
+.imagebox2 {
+/* Container for image and text */
+	margin: 100px 10%;
+	position: relative;
+	background: #EDE5D7;
+	text-shadow: 0px 0px 2px #C7B6A4;			/* Text shadow; horizontal skew, vertical skew, blur, color */
+}
+
+.imagebox2 img {
+/* Image location */
+	z-index: -1;								/* Puts image behind text (z index is layer) */
+	position: absolute; 						/* Fixes position and makes text ignore it */
+    top: -25vw;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 200%;								/* Image size */
+    height: auto;
+    opacity: 0.5;
+}
+
+.imagebox2 p {
+/* text over rat pic */
+	position: relative;
+	z-index: 1;
+}
+
+footer {
+/* Copyright at bottom of page */
+	text-align: center;
+	font-size: 14px;
+}
+
+
+/* GALLERY SECTION */
+
+
+.portfolioname {
+/* Selected portfolio at top of page */
+	/* No style needed yet */
+}
+
+.gallery {
+/* Puts photos in a grid */
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: 1rem;
+    width: 80%;
+	margin: 80px 10%;
+}
+
+.gallery-item {
+/* Photo position */
+    position: relative;
+    aspect-ratio: 1 / 1;
+    overflow: hidden;
+    margin: 0;
+}
+
+.gallery-item img {
+/* Photo size */
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    cursor: pointer;
+}
+
+.gallery-item figcaption {
+/* The text that appears on hover */
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.7);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.gallery-item:hover figcaption {
+/* Makes text appear */
+    opacity: 1;
+}
+
+dialog {
+    max-width: 800px;
+    width: 90%;
+    border: none;
+    border-radius: 10px;
+    padding: 2rem;
+    background-color: #282828;
+    color: white;
+}
+
+dialog img {
+    width: 100%;
+    height: auto;
+}
+
+dialog::backdrop {
+    background: rgba(0, 0, 0, 0.7);
+}
+
+
+/* NAV BAR SECTION */
+
+
+nav {
+/* Appearance of nav bar */
+	position: fixed;							/* Locks nav bar from moving when scrolling */
+    top: 0;										/* Puts nav bar at top of page */
+    left: 0;									/* Prevents blank space at top left of page */
+    height: 50px;								/* Sets a fixed height rather than resizing to content */
+    width: 100%;								/* Stretches nav bar across the page rather than resizing to content */
+    background: linear-gradient(90deg, #EDE5D7, #D3E4EA, #EDE5D7); 		/* Color for nav bar */
+
+/* Appearance of text inside nav bar */
+	display: flex;								/* Positions nav bar content in a horizontal line */
+	justify-content: center;					/* Centers items in the nav bar horizontally */
+	align-items: center;						/* Centers items in the nav bar vertically */
+	gap: 3%;									/* Creates a gap between nav buttons */
+	padding: 5px;								/* Adds space between button border and box border */
+	text-wrap: nowrap							/* Prevents the text from wrapping onto a new line when the page is resized */
+}
+
+.navbutton {
+/* Actual button appearance in nav bar */
+	font-size: 20px; font-family: arial;		/* Text size and font */
+	font-weight: 600; text-decoration: none;	/* Text weight/ boldness and underline removal */
+	color: #423D39;								/* Text color */
+	background-color: #EDBE00;					/* Button color / Base color */
+	padding: 10px 10px 10px 10px;				/* Button size; Top, Right, Bottom, Left */
+	border-top: 3px solid #FFE270;				/* Beveled edge for button depth effect; top color / lightest color */
+	border-left: 3px solid #FFE270;				/* Beveled edge for button depth effect; left color / lightest color */
+	border-right: 3px solid #A37500;			/* Beveled edge for button depth effect; right color / darkest color */
+	border-bottom: 3px solid #A37500;			/* Beveled edge for button depth effect; bottom color / darkest color */
+	border-radius: 12px;						/* Rounded corners */
+}
+
+.navbutton:hover {
+/* Makes the nav bar buttons appear pressed on hover */
+	position: relative; top: 2px;				/* Causes the button to shift down by 2px when hovered */
+	background-color: #CC9C00;					/* Button color / mid-dark color */
+	border-top: 3px solid #A37500;				/* Beveled edge for button depth effect; top color / darkest color */
+	border-left: 3px solid #A37500;				/* Beveled edge for button depth effect; left color / darkest color */
+	border-right: 3px solid #EDBE00;			/* Beveled edge for button depth effect; right color / base color */
+	border-bottom: 3px solid #EDBE00;			/* Beveled edge for button depth effect; bottom color / base color */
+}
+
+.navdesc {
+/* Hidden description text pop-up position */
+	display: none;								/* Hides the description until hover */
+	position: absolute;							/* Keeps it from messing up the text box's position on hover */
+	top: 115%;									/* Moves it down a bit */
+	left: 50%; transform: translateX(-50%);		/* Centers the text under the button */
+
+/* Description text appearance */
+	font-size: 16px; font-weight: 100; 			/* Sets size and resets the boldness */
+	background-color: rgb(237, 229, 215);		/* Text box color */
+	padding: 8px 8px 8px 8px;					/* Box size; Top, Right, Bottom, Left */
+	border-radius: 12px;						/* Rounded corners */
+	border: 1px solid rgb(0, 175, 237);			/* Border color */
+}
+
+.navbutton:hover .navdesc {
+/* Makes the description appear */
+	display: block;								/* Switched from "none" on hover */
+}
