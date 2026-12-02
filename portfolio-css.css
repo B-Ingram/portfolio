@@ -285,6 +285,7 @@ nav {
 	position: absolute;							/* Keeps it from messing up the text box's position on hover */
 	top: 115%;									/* Moves it down a bit */
 	left: 50%; transform: translateX(-50%);		/* Centers the text under the button */
+	box-shadow: 0px 0px 10px #A19389;			/* Shadow for the actual text box */
 
 /* Description text appearance */
 	font-size: 16px; font-weight: 100; 			/* Sets size and resets the boldness */
