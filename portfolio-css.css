@@ -238,6 +238,7 @@ dialog::backdrop {
 nav {
 /* Appearance of nav bar */
 	position: fixed;							/* Locks nav bar from moving when scrolling */
+	z-index: 50;								/* ensures nothing goes over the nav bar */
     top: 0;										/* Puts nav bar at top of page */
     left: 0;									/* Prevents blank space at top left of page */
     height: 50px;								/* Sets a fixed height rather than resizing to content */
