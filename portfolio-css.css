@@ -54,7 +54,7 @@ h1 {
 	font-size: 80px; font-family: Georgia;		/* Text size and font */
 	color: #423D39;								/* Text color */
 	text-shadow: 0px 3px 0.5px #7F542A;			/* Text shadow; horizontal skew, vertical skew, blur, color */
-	box-shadow: 0px 10px 60px #423D39;			/* Shadow for the actual text box */
+	box-shadow: 0px 10px 60px #A19389;			/* Shadow for the actual text box */
 	width: 150%;								/* Top, Right, Bottom, Left margin */
 	text-wrap: nowrap;
 
