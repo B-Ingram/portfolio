@@ -35,7 +35,7 @@ main {
 .aboutme {
 	background: linear-gradient(180deg, rgba(237, 229, 215, 0.5), rgba(237, 229, 215, 1), rgba(237, 229, 215, 1), rgba(237, 229, 215, 1)); /* Uses rgb for opacity */
 	margin-top: -2vw; 							/* Moves text up slightly */
-	text-shadow: 0px 0px 2px #EDE5D7;			/* Text shadow; horizontal skew, vertical skew, blur, color */
+	text-shadow: 0px 0px 20px #EDE5D7;			/* Text shadow; horizontal skew, vertical skew, blur, color */
 }
 
 header {
@@ -148,9 +148,10 @@ footer {
 /* GALLERY SECTION */
 
 
-.portfolioname {
+.portfolioname, .endtext {
 /* Selected portfolio at top of page */
-	text-shadow: 0px 9px 18px #C7B6A4;			/* Shadow for the actual text box */
+	text-shadow: 0px 9px 18px #C7B6A4;			/* Shadow under text */
+	text-align: center;
 }
 
 .gallerytitle {
@@ -183,6 +184,8 @@ footer {
     aspect-ratio: 1 / 1;
     overflow: hidden;
     margin: 0;
+    box-shadow: 10px 10px 10px #A19389;			/* Shadow behind image */
+
 }
 
 .gallery-item img {
@@ -232,6 +235,70 @@ dialog::backdrop {
     background: rgba(0, 0, 0, 0.7);
 }
 
+.papers {
+/* Gallery but for essay pdfs */
+	display: flex;
+	justify-content: center;
+	gap: 3rem;
+	width: 80%;
+	margin: 80px 10%;
+}
+
+.papers div {
+/* Description text */
+	width: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+	background-color:  ;
+}
+
+.papers h2 {
+/* Fixes spacing */
+    margin: 0;
+    line-height: 1.2;
+}
+
+.papers p {
+/* Fixes spacing */
+    margin: 0;
+}
+
+.paper-thumb {
+/* Thubmnail position */
+	position: relative;
+    overflow: hidden;
+    width: 700px;
+    flex-shrink: 0;
+    box-shadow: 10px 10px 10px #A19389;			/* Shadow behind image */
+}
+
+.paper-thumb img {
+/* Thumbnail size */
+	display: block;
+	width: 100%;
+	height: auto;
+}
+
+.paper-thumb figcaption {
+/* Click here text */
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.7);
+    color: #EDBE00;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+
+.paper-thumb:hover figcaption {
+/* Makes text appear */
+    opacity: 1;
+}
 
 /* NAV BAR SECTION */
 
