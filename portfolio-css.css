@@ -35,7 +35,7 @@ main {
 .aboutme {
 	background: linear-gradient(180deg, rgba(237, 229, 215, 0.5), rgba(237, 229, 215, 1), rgba(237, 229, 215, 1), rgba(237, 229, 215, 1)); /* Uses rgb for opacity */
 	margin-top: -2vw; 							/* Moves text up slightly */
-	text-shadow: 0px 0px 2px #C7B6A4;			/* Text shadow; horizontal skew, vertical skew, blur, color */
+	text-shadow: 0px 0px 2px #EDE5D7;			/* Text shadow; horizontal skew, vertical skew, blur, color */
 }
 
 header {
