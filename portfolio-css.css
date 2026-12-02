@@ -149,7 +149,7 @@ footer {
 
 .portfolioname {
 /* Selected portfolio at top of page */
-	/* No style needed yet */
+	text-shadow: 0px 9px 18px #C7B6A4;			/* Shadow for the actual text box */
 }
 
 .gallerytitle {
@@ -259,6 +259,7 @@ nav {
 	font-size: 20px; font-family: arial;		/* Text size and font */
 	font-weight: 600; text-decoration: none;	/* Text weight/ boldness and underline removal */
 	color: #423D39;								/* Text color */
+	box-shadow: 3px 3px 5px #8CADD0;			/* Shadow for the actual text box */
 	background-color: #EDBE00;					/* Button color / Base color */
 	padding: 10px 10px 10px 10px;				/* Button size; Top, Right, Bottom, Left */
 	border-top: 3px solid #FFE270;				/* Beveled edge for button depth effect; top color / lightest color */
