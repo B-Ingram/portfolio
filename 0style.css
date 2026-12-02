@@ -22,7 +22,7 @@ body {
 	color: #423D39;								/* Text color */
 	line-height: 1.5;							/* Adds space between lines (web default 1.2) */
 	text-align: justify;						/* Justifies text into a box */
-	background-color: #EDE5D7; 					/* Solid background color */
+	background: linear-gradient(90deg, #C7B6A4, #EDE5D7, #EDE5D7, #EDE5D7, #EDE5D7, #EDE5D7, #C7B6A4); 					/* Gradient background */
 }
 
 main {
@@ -244,7 +244,7 @@ nav {
     left: 0;									/* Prevents blank space at top left of page */
     height: 50px;								/* Sets a fixed height rather than resizing to content */
     width: 100%;								/* Stretches nav bar across the page rather than resizing to content */
-    background: linear-gradient(90deg, #EDE5D7, #D3E4EA, #EDE5D7); 		/* Color for nav bar */
+    background: linear-gradient(90deg, #C7B6A4, #EDE5D7, #D8E4E6, #D3E4EA, #D8E4E6, #EDE5D7, #C7B6A4); 		/* Color for nav bar  - dark tan, tan, mix, blue, mix, tan, dark tan */
 
 /* Appearance of text inside nav bar */
 	display: flex;								/* Positions nav bar content in a horizontal line */
@@ -290,10 +290,10 @@ nav {
 
 /* Description text appearance */
 	font-size: 16px; font-weight: 100; 			/* Sets size and resets the boldness */
-	background-color: rgb(237, 229, 215);		/* Text box color */
+	background-color: #EDE5D7;					/* Text box color */
 	padding: 8px 8px 8px 8px;					/* Box size; Top, Right, Bottom, Left */
 	border-radius: 12px;						/* Rounded corners */
-	border: 1px solid rgb(0, 175, 237);			/* Border color */
+	border: 1px solid #8BD3EE;					/* Border color */
 }
 
 .navbutton:hover .navdesc {
