@@ -255,13 +255,13 @@ dialog::backdrop {
 
 .papers h2 {
 /* Fixes spacing */
-    margin: 0;
+    margin: 80px 10%;
     line-height: 1.2;
 }
 
 .papers p {
 /* Fixes spacing */
-    margin: 0;
+    margin: 80px 10%;
 }
 
 .paper-thumb {
