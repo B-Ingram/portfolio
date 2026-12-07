@@ -143,6 +143,20 @@ footer {
 /* GALLERY SECTION */
 
 
+.reload {
+/* advices to reload tab if images do not load */
+	position: fixed;
+    left: 0;
+    bottom: 0;
+    height: 35px;
+    width: 100%;
+    padding: 3px;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	background: linear-gradient(90deg, #C7B6A4, #EDE5D7, #EDE5D7, #D8E4E6, #D3E4EA, #D8E4E6, #EDE5D7, #EDE5D7, #C7B6A4); 		/* Color for bar  - dark tan, tan, tan, mix, blue, mix, tan, tan, dark tan */
+}
+
 .portfolioname, .endtext {
 /* Selected portfolio at top of page */
 	text-shadow: 0px 9px 18px #C7B6A4;			/* Shadow under text */
