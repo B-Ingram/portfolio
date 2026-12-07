@@ -13,6 +13,8 @@
 /* GREY			rgb(93, 106, 133)	5D6A85 */
 
 
+
+
 /* MAIN TEXT AND HOMEPAGE SECTION */
 
 
@@ -112,30 +114,23 @@ h3 {
     margin-bottom: 0.1em;
 }
 
-.imagebox2 {
-/* Container for image and text */
-	margin: 100px 10%;
-	position: relative;
-	background: #EDE5D7;
-	text-shadow: 0px 0px 2px #C7B6A4;			/* Text shadow; horizontal skew, vertical skew, blur, color */
+.demobox {
+/* looping gif on homepage */
+    position: relative;
+	width: 80%;									/* Corners do not reach edge of page */
+	margin: 0 auto;								/* Auto sets height to match image */
+    display: flex;
+    justify-content: center;					/* Horizontal alignment */
+    align-items: center;						/* Vertical alignment */
+
+	background: linear-gradient(90deg, rgba(255, 255, 255, 0), rgba(255, 255, 255, 1), rgba(255, 255, 255, 1), rgba(255, 255, 255, 1), rgba(255, 255, 255, 0)); /* Uses rgb for opacity */
 }
 
-.imagebox2 img {
-/* Image location */
-	z-index: -1;								/* Puts image behind text (z index is layer) */
-	position: absolute; 						/* Fixes position and makes text ignore it */
-    top: -25vw;
-    left: 50%;
-    transform: translateX(-50%);
-    width: 200%;								/* Image size */
-    height: auto;
-    opacity: 0.5;
-}
-
-.imagebox2 p {
-/* text over rat pic */
-	position: relative;
-	z-index: 1;
+.animdemo {
+/* looping gif on homepage */
+    position: relative;
+    max-width: 60%;								/* Sets image size */
+    max-height: 99%;							/* Sets image size */
 }
 
 footer {
