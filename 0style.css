@@ -264,17 +264,19 @@ dialog::backdrop {
 .paper-thumb {
 /* Thubmnail position */
 	position: relative;
+	display: flex;
     overflow: hidden;
     width: 700px;
 	height: 440px;
-    flex-shrink: 0;
+    align-items: center;
+	justify-content: center;
     box-shadow: 10px 10px 10px #A19389;			/* Shadow behind image */
 }
 
 .paper-thumb img {
 /* Thumbnail size */
 	display: block;
-	width: 100%;
+	max-height: 440px;
 }
 
 .paper-thumb figcaption {
